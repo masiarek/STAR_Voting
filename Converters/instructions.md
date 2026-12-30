@@ -25,7 +25,7 @@ You can set compressed=True to aggregate identical ballots in the output.
 ## How to Run
 The script currently runs test cases defined at the bottom of the file.
 
-Open star_ballot_converter.py.
+Open convert_ranks_to_scores.py.
 
 Scroll to the bottom if __name__ == "__main__": section.
 
@@ -42,7 +42,7 @@ run_example("My Election", my_ballots, strict=True, rule='High', compressed=True
 
 Run the script in your terminal:
 
-python star_ballot_converter.py
+python convert_ranks_to_scores.py
 
 
 ## Output Options

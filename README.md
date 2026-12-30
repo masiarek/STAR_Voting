@@ -32,4 +32,5 @@ and avoids the worst pitfalls.  It's really great!
 
 
 More info at: https://www.starvoting.us
-Video: https://www.youtube.com/watch?v=3-mOeUXAkV0
+
+[Watch "How Does STAR Voting Work?" on YouTube](https://www.youtube.com/watch?v=fKg0fRL88zc)

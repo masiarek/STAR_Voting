@@ -19,7 +19,7 @@
 ## Credits
 
 - **[Arend Peter Castelein](https://github.com/ArendPeter)** wrote most of the counting script: the [table of head-to-head preferences](https://github.com/masiarek/STAR_Voting/commit/e7a66135551020f3819136886be163b7b0f4960d) in October 2021, and the [simple ballot format and the script's present structure](https://github.com/masiarek/STAR_Voting/commit/a5e775aff69c678c9354738f5bc0c0a7d6160f01) in November 2021.
-- **[Larry Hastings](https://github.com/larryhastings)** wrote [starvote](https://github.com/larryhastings/starvote), a Python library that counts STAR elections. Until December 2026 most of this page was text from its README, without credit. That text is copyright 2023–2024 by Larry Hastings, under [starvote's license](https://github.com/larryhastings/starvote/blob/main/LICENSE).
+- **[Larry Hastings](https://github.com/larryhastings)** wrote [starvote](https://github.com/larryhastings/starvote), a Python library that counts STAR elections. Until December 2026 most of this page was text from its README, without credit. That text is copyright 2023–2024 by Larry Hastings, under [starvote's license](https://github.com/larryhastings/starvote/blob/master/LICENSE).
 - **Adam Masiarek** started this repository in May 2021 and wrote the first version of the counting script.
 
 [License](LICENSE)
